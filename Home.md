@@ -50,3 +50,38 @@ used to retrieve data from database objects, like tables
 ```
 SELECT * FROM sales;
 ```
+
+##### INSERT statement
+used to insert data into tables
+
+##### UPDATE statement
+allows you to renew existing data of your tables
+
+##### DELETE statement
+with DELETE, you can specify precisely what you would like to be removed
+
+- functions similarly to the TRUNCATE statement
+TRUNCATE vs. DELETE
+TRUNCATE allows us to remove all the records contained in a table
+
+### Data Control Language (DCL)
+##### GRANT and REVOKE statements
+allow us to manage the rights users have in a database
+##### REVOKE clause
+used to revoke permissions and privileges of database users
+
+```
+REVOKE type_of_permission ON database_name.table_name FROM ‘username’@’localhost’
+```
+
+
+#### Homework 
+```
+create table Addressbook
+(regist_no integer not null,
+ name varchar(128) not null,
+ address varchar(256) not null,
+ tel_no char(10),
+ mail_address char(20),
+ primary key (regist_no));
+```
