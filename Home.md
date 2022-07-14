@@ -85,3 +85,6 @@ create table Addressbook
  mail_address char(20),
  primary key (regist_no));
 ```
+
+
+[[https://github.com/guanqin-123/TeachingForSQL/blob/main/SELECT.png|width=800px]]
