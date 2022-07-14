@@ -89,3 +89,48 @@ create table Addressbook
 #### SELECT
 
 [[https://github.com/guanqin-123/TeachingForSQL/blob/main/SELECT.png|width=800px]]
+
+#### 2.1 HOMEWORK 
+```
+SELECT product_name, regist_date
+ FROM product 
+where regist_date > '2009-4-28'
+```
+#### 2.2 HOMEWORK 
+
+- (1) 未有价格的 商品 
+- (2) 有价格的 商品
+- （3） 有名称的商品
+
+#### 2.3 HOMEWORK
+```
+SELECT sale_price, purchase_price 
+FROM product
+WHERE (sale_price - purchase_price) >= 500
+
+----
+
+SELECT sale_price, purchase_price 
+FROM product
+WHERE NOT (sale_price - purchase_price) < 500
+
+```
+#### 2.4 HOMEWORK
+```
+SELECT product_name, product_type, (sale_price*0.9 - purchase_price) AS profit
+FROM product
+WHERE profit >100
+
+
+#### 2.5 HOMEWORK
+GROUP BY 在最后
+
+#### 2.6 HOMEWORK
+```
+SELECT product_type, SUM(sale_price), SUM(purchase_price)
+FROM product
+WHERE SUM(sale_price) > SUM(purchase_price)*1.5
+```
+#### 2.7 HOMEWORK
+
+ORDER BY register_date DESE
