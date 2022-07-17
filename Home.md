@@ -134,3 +134,40 @@ WHERE SUM(sale_price) > SUM(purchase_price)*1.5
 #### 2.7 HOMEWORK
 
 ORDER BY register_date DESE
+
+#### 3. VIEW points
+
+[[https://github.com/guanqin-123/TeachingForSQL/blob/main/VIEW.png|width=800px]]
+
+#### 3.3 HOMEWORK
+
+```
+SELECT product_id, product_name, product_type,sale_price, AVG(sale_price)
+FROM product
+ORDER BY product_id
+
+```
+
+#### 3.4 HOMEWORK
+```
+CREATE VIEW AvgPriceByType(product_id, product_name, product_type,sale_price, AVG(sale_price))
+AS
+SELECT product_id, product_name, product_type,sale_price, AVG(sale_price)
+  FROM product,
+  WHERE sale_price = (SELECT AVG(sale_price)
+```
+#### 3.5 HOMEWORK YES
+
+#### 3.6 HOMEWORK 
+- 购买价格不含有 500, 2800, 5000 的两列表格，含有NULL数据
+- 购买价格不含有 500, 2800, 5000 的两列表格， 且均有价格
+
+#### 3.7 HOMEWORK 
+
+SELECT COUNT(CASE WHEN sale_price<=1000 THEN sale_price ELSE NULL end)AS low_price,
+    COUNT(CASE WHEN sale_price >1000 THEN sale_price<=3000 ELSE sale_price else null end) AS mid_price,
+    COUNT(CASE WHEN sale_price>3000 THEN sale_price ELSE null end) as high_price 
+FROM product;
+
+
+
