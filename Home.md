@@ -121,23 +121,28 @@ SELECT product_name, product_type, (sale_price*0.9 - purchase_price) AS profit
 FROM product
 WHERE profit >100
 
-
+```
 #### 2.5 HOMEWORK
 GROUP BY 在最后
 
 #### 2.6 HOMEWORK
+
 ```
 SELECT product_type, SUM(sale_price), SUM(purchase_price)
 FROM product
 WHERE SUM(sale_price) > SUM(purchase_price)*1.5
+
 ```
+
 #### 2.7 HOMEWORK
 
 ORDER BY register_date DESE
 
 #### 3. VIEW points
 
+
 [[https://github.com/guanqin-123/TeachingForSQL/blob/main/VIEW.png|width=800px]]
+
 
 #### 3.3 HOMEWORK
 
